@@ -1,11 +1,11 @@
 {
   "$GMSprite":"v2",
   "%Name":"SlotMachineLose",
-  "bboxMode":0,
+  "bboxMode":2,
   "bbox_bottom":42,
   "bbox_left":0,
   "bbox_right":18,
-  "bbox_top":1,
+  "bbox_top":25,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
