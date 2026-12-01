@@ -1,3 +1,11 @@
+// Freeze while a dialogue box is open
+if (instance_exists(Obj_Dialog))
+{
+	image_speed = 0
+	image_index = 0
+	exit
+}
+
 var _right = keyboard_check(ord("D"))
 var _left = keyboard_check(ord("A"))
 var _down = keyboard_check(ord("S"))

@@ -1,13 +1,10 @@
 /// Wife - Step
 
-// Stop talking if the player walks away
-if (talking && instance_exists(Obj_Interact_Manager) && Obj_Interact_Manager.target != id)
-{
-    talking = false;
-}
+// She's talking while her dialogue box is open
+talking = instance_exists(Obj_Dialog) && Obj_Dialog.speaker == id;
 
 // Update the prompt text
-interact_prompt = talking ? "stop talking" : "talk to " + npc_name;
+interact_prompt = "talk to " + npc_name;
 
 // Show the right sprite
 var _want = talking ? Wife_Talking : Wife_Idle;

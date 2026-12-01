@@ -39,4 +39,8 @@ if (variable_global_exists("spawn_x")&& global.spawn_x != undefined){
 	//only use it once
 	global.spawn_x = undefined
 }
-//near_door = noone
+//Coming back from blackjack: face the same way as before
+if (variable_global_exists("spawn_sprite") && global.spawn_sprite != undefined){
+	sprite_index = global.spawn_sprite
+	global.spawn_sprite = undefined
+}

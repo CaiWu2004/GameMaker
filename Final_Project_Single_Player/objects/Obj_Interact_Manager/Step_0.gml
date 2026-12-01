@@ -1,5 +1,21 @@
 /// Obj_Interact_Manager - Step
 target = noone;
+
+// A dialogue box is open: F goes to the box (next line / close / confirm),
+// Esc closes it, the player can't start anything else, and the prompt is hidden.
+if (instance_exists(Obj_Dialog))
+{
+    if (keyboard_check_pressed(ord("F")))
+    {
+        with (Obj_Dialog) advance();
+    }
+    else if (keyboard_check_pressed(vk_escape))
+    {
+        with (Obj_Dialog) close();
+    }
+    exit;
+}
+
 if (!instance_exists(Player)) exit;
 
 var _p = instance_find(Player, 0);

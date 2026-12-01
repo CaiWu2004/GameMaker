@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"src_dialog",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"src_dialog",
+  "parent":{
+    "name":"Script",
+    "path":"folders/Script.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

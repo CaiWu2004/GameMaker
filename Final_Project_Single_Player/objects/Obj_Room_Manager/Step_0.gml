@@ -1,7 +1,14 @@
 // 1 or Space -> House
-if (keyboard_check_pressed(vk_space)
-|| keyboard_check_pressed(ord("1"))
-|| keyboard_check_pressed(vk_numpad1)){
+//if (keyboard_check_pressed(vk_space)
+//|| keyboard_check_pressed(ord("1"))
+//|| keyboard_check_pressed(vk_numpad1)){
+//	goto_room(House)
+//}
+if (room == Home && keyboard_check_pressed(vk_space)){
+	goto_room(House)
+}
+
+else if (keyboard_check_pressed(ord("1")) || keyboard_check_pressed(vk_numpad1)){
 	goto_room(House)
 }
 
