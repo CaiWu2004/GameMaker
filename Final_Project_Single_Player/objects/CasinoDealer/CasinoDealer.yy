@@ -3,8 +3,6 @@
   "%Name":"CasinoDealer",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":73,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"CasinoDealer",
@@ -14,8 +12,8 @@
     "path":"folders/Object/Character.yy",
   },
   "parentObjectId":{
-    "name":"Obj_Solid",
-    "path":"objects/Obj_Solid/Obj_Solid.yy",
+    "name":"Obj_NPC",
+    "path":"objects/Obj_NPC/Obj_NPC.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

@@ -100,6 +100,7 @@
     {"id":{"name":"Obj_Lock","path":"objects/Obj_Lock/Obj_Lock.yy",},},
     {"id":{"name":"Obj_Newspaper_Box","path":"objects/Obj_Newspaper_Box/Obj_Newspaper_Box.yy",},},
     {"id":{"name":"Obj_Nightstand","path":"objects/Obj_Nightstand/Obj_Nightstand.yy",},},
+    {"id":{"name":"Obj_NPC","path":"objects/Obj_NPC/Obj_NPC.yy",},},
     {"id":{"name":"Obj_Parallax","path":"objects/Obj_Parallax/Obj_Parallax.yy",},},
     {"id":{"name":"Obj_Pillar_Left","path":"objects/Obj_Pillar_Left/Obj_Pillar_Left.yy",},},
     {"id":{"name":"Obj_Pillar_Right","path":"objects/Obj_Pillar_Right/Obj_Pillar_Right.yy",},},

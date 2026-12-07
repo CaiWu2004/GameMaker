@@ -5,7 +5,7 @@ messages        = [];        // array of { name, msg }
 current_message = 0;         // which line we're on
 current_char    = 0;         // how many letters are showing (typewriter)
 draw_message    = "";        // the part of the line drawn so far
-char_speed      = 0.5;       // letters per step (0.5 = 30 letters a second at 60 FPS)
+char_speed      = global.dialog_style.char_speed; // letters per step (set in src_dialog)
 speaker         = noone;     // who we're talking to
 on_confirm      = undefined; // function to run on F at the last line (optional)
 confirm_text    = "yes";     // word shown after F on the last line

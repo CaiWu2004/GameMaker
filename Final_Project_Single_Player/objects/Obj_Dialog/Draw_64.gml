@@ -1,22 +1,25 @@
 /// Obj_Dialog - Draw GUI  (box along the bottom of the screen)
+// All sizes and colours come from global.dialog_style in the src_dialog script.
 if (array_length(messages) == 0) exit;
+
+var _st = global.dialog_style;
+if (_st.font != -1) draw_set_font(_st.font);
 
 var _gw = display_get_gui_width();
 var _gh = display_get_gui_height();
 
-var _margin = 24;
-var _pad    = 20;
-var _box_x1 = _margin;
-var _box_x2 = _gw - _margin;
-var _box_y1 = _gh * 0.70;
-var _box_y2 = _gh - _margin;
+var _box_x1 = _st.margin;
+var _box_x2 = _gw - _st.margin;
+var _box_y1 = _gh * _st.box_top;
+var _box_y2 = _gh - _st.margin;
+var _pad    = _st.padding;
 
 // Box
-draw_set_alpha(0.85);
-draw_set_colour(c_black);
+draw_set_alpha(_st.box_alpha);
+draw_set_colour(_st.box_colour);
 draw_roundrect_ext(_box_x1, _box_y1, _box_x2, _box_y2, 16, 16, false);
 draw_set_alpha(1);
-draw_set_colour(c_white);
+draw_set_colour(_st.border_colour);
 draw_roundrect_ext(_box_x1, _box_y1, _box_x2, _box_y2, 16, 16, true);
 
 draw_set_halign(fa_left);
@@ -30,15 +33,14 @@ var _name = messages[current_message].name;
 if (_name != "")
 {
     draw_set_colour(dialog_name_color(_name));
-    draw_text_transformed(_tx, _ty, _name, 2, 2, 0);
-    _ty += string_height(_name) * 2 + 8;
+    draw_text_transformed(_tx, _ty, _name, _st.name_scale, _st.name_scale, 0);
+    _ty += string_height(_name) * _st.name_scale + 8;
 }
 
 // The line, wrapped to fit the box
-var _scale = 1.75;
-var _wrap  = (_box_x2 - _box_x1 - _pad * 2) / _scale;
-draw_set_colour(c_white);
-draw_text_ext_transformed(_tx, _ty, draw_message, -1, _wrap, _scale, _scale, 0);
+var _wrap = (_box_x2 - _box_x1 - _pad * 2) / _st.text_scale;
+draw_set_colour(_st.text_colour);
+draw_text_ext_transformed(_tx, _ty, draw_message, -1, _wrap, _st.text_scale, _st.text_scale, 0);
 
 // "F" hint once the line has finished typing (blinks)
 if (current_char >= string_length(messages[current_message].msg)
@@ -46,7 +48,7 @@ if (current_char >= string_length(messages[current_message].msg)
 {
     draw_set_halign(fa_right);
     draw_set_valign(fa_bottom);
-    draw_set_colour(c_yellow);
+    draw_set_colour(_st.hint_colour);
     var _hint;
     if (current_message < array_length(messages) - 1) _hint = "F >";
     else if (on_confirm != undefined)                   _hint = "F  " + confirm_text + "     ESC  leave";
@@ -55,6 +57,7 @@ if (current_char >= string_length(messages[current_message].msg)
 }
 
 // Reset
+draw_set_font(-1);
 draw_set_halign(fa_left);
 draw_set_valign(fa_top);
 draw_set_colour(c_white);

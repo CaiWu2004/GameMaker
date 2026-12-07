@@ -11,6 +11,37 @@ global.char_colors = {
     "Dealer":  c_orange,
 };
 
+
+// How the dialogue box looks. Change anything here to restyle every box.
+global.dialog_style = {
+    box_colour:    c_black,
+    box_alpha:     0.85,
+    border_colour: c_white,
+    text_colour:   c_white,
+    hint_colour:   c_yellow,
+    font:          -1,      // -1 = default font, or a font asset e.g. Fnt_Dialog
+    text_scale:    1.75,    // size of the text
+    name_scale:    2,       // size of the speaker's name
+    box_top:       0.70,    // box starts 70% of the way down the screen
+    margin:        24,      // gap between the box and the screen edges
+    padding:       20,      // gap between the box edge and the text
+    char_speed:    0.5,     // typewriter: letters per step (bigger = faster)
+};
+
+/// Change an NPC's lines at any time.
+/// _npc: an instance (e.g. the Wife) or an object (e.g. Women = every Women)
+/// _lines: the new dialog array
+/// _repeat: (optional) lines from the 2nd talk on
+function npc_set_dialog(_npc, _lines, _repeat = undefined)
+{
+    with (_npc)
+    {
+        dialog        = _lines;
+        dialog_repeat = _repeat;
+        talk_count    = 0;
+    }
+}
+
 /// Open a dialogue box.
 /// _messages: array of lines. Each line is either
 ///     { name: "Wife", msg: "Hello" }   (someone speaking)

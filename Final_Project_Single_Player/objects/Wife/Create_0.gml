@@ -1,18 +1,11 @@
 /// Wife - Create
-event_inherited();
+event_inherited();          // Obj_NPC does the name tag, F to talk, dialogue box
 
-sprite_index = Wife_Idle;
-image_speed  = 1;
+npc_name    = "Wife";
+idle_sprite = Wife_Idle;
+talk_sprite = Wife_Talking; // swaps while she's talking
 
-talking     = false;   // true while her dialogue box is open
-
-// Draw in front of / behind things based on where her feet are
-depth = -y;
-
-npc_name = "Wife";
-
-// What she says. A plain string = she says it.
-// { name: "You", msg: "..." } = someone else says it.
+// A plain string = she says it.  { name: "You", msg: "..." } = someone else says it.
 dialog = [
     "You're up early. Where are you off to?",
     { name: "You", msg: "Just heading out for a bit." },
@@ -21,7 +14,7 @@ dialog = [
     "Please. Just come home with something left in your pocket.",
 ];
 
-make_interactable("talk to " + npc_name, function()
-{
-    create_dialog(dialog, id);
-}, 40);
+// What she says if you talk to her again
+dialog_repeat = [
+    "Still here? Go on, then. Be careful.",
+];
