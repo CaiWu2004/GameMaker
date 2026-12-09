@@ -1,0 +1,1 @@
+if (instance_exists(Obj_BGM)) Obj_BGM.play_bgm(background_menu);

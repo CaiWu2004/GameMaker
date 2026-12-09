@@ -1,30 +1,32 @@
-body/bodies/male/walk.png
-	- Note: see details at https://opengameart.org/content/lpc-character-bases; 'Thick' Male Revised Run/Climb by JaidynReiman (based on ElizaWy's LPC Revised)
+body/bodies/female/walk.png
+	- Note: see details at https://opengameart.org/content/lpc-character-bases
 	- Licenses:
 		- OGA-BY 3.0
 		- CC-BY-SA 3.0
 		- GPL 3.0
 	- Authors:
-		- bluecarrot16
-		- JaidynReiman
 		- Benjamin K. Smith (BenCreating)
-		- Evert
-		- Eliza Wyatt (ElizaWy)
+		- bluecarrot16
 		- TheraHedwig
+		- Evert
 		- MuffinElZangano
 		- Durrani
+		- Pierre Vigier (pvigier)
+		- ElizaWy
+		- Matthew Krohn (makrohn)
 		- Johannes Sjölund (wulax)
 		- Stephen Challener (Redshrike)
 	- Links:
 		- https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
 		- https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+		- https://opengameart.org/content/lpc-ladies
+		- https://opengameart.org/content/lpc-7-womens-shirts
+		- https://opengameart.org/content/lpc-jump-expanded
+		- https://opengameart.org/content/lpc-be-seated
+		- https://opengameart.org/content/lpc-revised-character-basics
+		- https://gitlab.com/vagabondgame/lpc-characters
 		- https://opengameart.org/content/lpc-male-jumping-animation-by-durrani
 		- https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle
-		- https://opengameart.org/content/lpc-revised-character-basics
-		- https://opengameart.org/content/lpc-be-seated
-		- https://opengameart.org/content/lpc-runcycle-for-male-muscular-and-pregnant-character-bases-with-modular-heads
-		- https://opengameart.org/content/lpc-jump-expanded
-		- https://opengameart.org/content/lpc-character-bases
 
 head/heads/human/male/walk.png
 	- Note: original head by Redshrike, tweaks by BenCreating, modular version by bluecarrot16
@@ -40,7 +42,7 @@ head/heads/human/male/walk.png
 		- https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
 		- https://opengameart.org/content/lpc-character-bases
 
-head/faces/male/neutral/walk.png
+head/faces/male/blush/walk.png
 	- Note: Original by Redshrike, Expressions by ElizaWy, mapped to all frames by JaidynReiman
 	- Licenses:
 		- OGA-BY 3.0
@@ -62,61 +64,27 @@ shadow/adult/walk.png
 	- Links:
 		- https://opengameart.org/content/shadow-for-lpc-sprite
 
-eyes/eyebrows/thin/adult/walk.png
+hair/princess/adult/fg/walk.png
 	- Licenses:
 		- OGA-BY 3.0
-	- Authors:
-		- ElizaWy
-	- Links:
-		- https://github.com/ElizaWy/LPC/tree/main/Characters/Hair
-		- https://opengameart.org/content/lpc-expanded-sit-run-jump-more
-
-hair/high_and_tight/adult/walk.png
-	- Licenses:
 		- CC-BY-SA 3.0
 		- GPL 3.0
 	- Authors:
-		- Skorpio
-		- bluecarrot16
-	- Links:
-		- https://opengameart.org/content/lpc-skorpios-scifi-sprite-pack
-		- https://opengameart.org/content/lpc-hair
-
-facial/glasses/glasses/adult/walk/black.png
-	- Licenses:
-		- OGA-BY 3.0
-	- Authors:
-		- ElizaWy
-	- Links:
-		- https://github.com/ElizaWy/LPC/tree/main/Characters/Head%20Accessories
-		- https://opengameart.org/content/lpc-expanded-sit-run-jump-more
-
-arms/wrists/cuffs/male/walk.png
-	- Note: Original by bluecarrot16, climb/jump/sit/emote/run by JaidynReiman
-	- Licenses:
-		- OGA-BY 3.0
-	- Authors:
-		- bluecarrot16
 		- JaidynReiman
+		- Lanea Zimmerman (Sharm)
 	- Links:
-		- https://opengameart.org/content/lpc-pirates
+		- https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+		- https://opengameart.org/content/lpc-expanded-hair
 
-torso/clothes/vest/male/walk/black.png
+facial/earrings/pear/female/walk/blue.png
 	- Licenses:
-		- CC-BY-SA 3.0
-		- GPL 3.0
+		- CC0
 	- Authors:
 		- bluecarrot16
-		- Thane Brimhall (pennomi)
-		- laetissima
-		- Stephen Challener (Redshrike)
-		- Johannes Sjölund (wulax)
 	- Links:
-		- https://opengameart.org/content/lpc-2-characters
-		- https://opengameart.org/content/lpc-gentleman
-		- https://opengameart.org/content/lpc-pirates
+		- https://opengameart.org/content/lpc-jewelry
 
-torso/clothes/longsleeve/longsleeve2_cardigan/male/walk.png
+torso/clothes/longsleeve/longsleeve2_vneck/female/walk.png
 	- Note: original by ElizaWy; spellcast/thrust/shoot/hurt/male adapted from original by JaidynReiman
 	- Licenses:
 		- OGA-BY 3.0
@@ -131,40 +99,43 @@ torso/clothes/longsleeve/longsleeve2_cardigan/male/walk.png
 		- https://opengameart.org/content/lpc-expanded-sit-run-jump-more
 		- https://opengameart.org/content/lpc-expanded-simple-shirts
 
-legs/formal/male/walk.png
-	- Note: Original pants by Stephen Challener (Redshrike), thrust/shoot bases by Wulax, Formal Pants by Bluecarrot16, climb/jump/run/sit/emotes/revised combat by JaidynReiman
+torso/aprons/apron_full/female/walk/slate.png
+	- Note: original apron by ElizaWy, extended to all animation frames and edited for v3 bases by bluecarrot16
 	- Licenses:
 		- OGA-BY 3.0
+		- GPL 3.0
+	- Authors:
+		- ElizaWy
+		- bluecarrot16
+	- Links:
+		- http://opengameart.org/content/lpc-clothing-updates
+
+legs/hose/thin/walk.png
+	- Note: Original bases by Redshrike, thrust/shoot bases by Wulax, original by ElizaWy, remaining frames by JaidynReiman
+	- Licenses:
+		- OGA-BY 3.0
+	- Authors:
+		- ElizaWy
+		- JaidynReiman
+		- Johannes Sjölund (wulax)
+		- Stephen Challener (Redshrike)
+	- Links:
+		- https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing
+		- https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+		- https://opengameart.org/content/lpc-expanded-pants
+
+feet/slippers/thin/walk.png
+	- Note: original by Luke Mehl, Joe White did thrust/shoot animations, edited for v3 bases and male sprites by bluecarrot16, Jump/Sit/Emote/Run/Revised Combat by JaidynReiman
+	- Licenses:
 		- CC-BY-SA 3.0
 		- GPL 3.0
 	- Authors:
 		- bluecarrot16
 		- JaidynReiman
-		- ElizaWy
-		- Johannes Sjölund (wulax)
-		- Stephen Challener (Redshrike)
+		- Joe White
+		- Luke Mehl
 	- Links:
-		- https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
-		- https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
-		- https://opengameart.org/content/lpc-2-characters
-		- https://opengameart.org/content/lpc-gentleman
-		- https://opengameart.org/content/lpc-expanded-pants
-
-feet/shoes/sara/male/walk.png
-	- Note: LPC Sara by Redshrike, contributed by William Thompsonj, Shoes Separated by Bluecarrot16, Male Version and Jump/Sit/Emote/Run/Revised Combat by JaidynReiman
-	- Licenses:
-		- OGA-BY 3.0
-		- CC-BY 3.0+
-		- GPL 2.0
-		- GPL 3.0
-	- Authors:
-		- JaidynReiman
-		- Bluecarrot16
-		- Mandi Paugh
-		- Stephen Challener (Redshrike)
-		- William.Thompsonj
-	- Links:
-		- http://opengameart.org/content/sara-wizard
-		- https://opengameart.org/content/lpc-sara
+		- https://opengameart.org/content/thin-mage-clothing-set
+		- http://opengameart.org/content/lpc-clothing-updates
 		- https://opengameart.org/content/lpc-expanded-socks-shoes
 

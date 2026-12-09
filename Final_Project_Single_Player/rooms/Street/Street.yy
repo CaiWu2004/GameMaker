@@ -1,7 +1,7 @@
 {
   "$GMRoom":"v1",
   "%Name":"Street",
-  "creationCodeFile":"",
+  "creationCodeFile":"rooms/Street/RoomCreationCode.gml",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
@@ -107,6 +107,7 @@
     {"name":"inst_C4D461D","path":"rooms/Street/Street.yy",},
     {"name":"inst_6CEEB421","path":"rooms/Street/Street.yy",},
     {"name":"inst_39E28B6C","path":"rooms/Street/Street.yy",},
+    {"name":"inst_18E505E0","path":"rooms/Street/Street.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -212,6 +213,7 @@
         {"$GMRInstance":"v4","%Name":"inst_C4D461D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_C4D461D","objectId":{"name":"Women","path":"objects/Women/Women.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":960.0,"y":704.0,},
         {"$GMRInstance":"v4","%Name":"inst_6CEEB421","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6CEEB421","objectId":{"name":"Women","path":"objects/Women/Women.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":544.0,"y":416.0,},
         {"$GMRInstance":"v4","%Name":"inst_39E28B6C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_39E28B6C","objectId":{"name":"GrandMa_Standing","path":"objects/GrandMa_Standing/GrandMa_Standing.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":480.0,"y":416.0,},
+        {"$GMRInstance":"v4","%Name":"inst_18E505E0","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_18E505E0","objectId":{"name":"Obj_Follow_Camera","path":"objects/Obj_Follow_Camera/Obj_Follow_Camera.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1312.0,"y":-64.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"CityStreet","path":"sprites/CityStreet/CityStreet.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],

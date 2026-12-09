@@ -1,7 +1,7 @@
 {
   "$GMRoom":"v1",
   "%Name":"House",
-  "creationCodeFile":"",
+  "creationCodeFile":"rooms/House/RoomCreationCode.gml",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
