@@ -2,6 +2,7 @@
 // These run once when the game starts, so they exist in every room
 global.day  = 1;   // Day 1, Day 2, Day 3...
 global.hour = 9;   // current hour (0-24), kept updated by Obj_Day_Night
+global.money = 10000; // starting money (shared by blackjack and slots)
 
 // Remembers which day each message was last shown (so each shows once per day)
 global.morning_msg_day = 0;

@@ -3,8 +3,7 @@ randomize();
 gpu_set_texfilter(false);
 
 // Money and betting
-money = 1000;
-bet = 100;
+bet = min(100, global.money);
 bet_increment = 25;
 winnings = 0;
 
@@ -32,12 +31,12 @@ function start_spin() {
         return;
     }
 
-    if (money < bet || bet <= 0) {
+    if (global.money < bet || bet <= 0) {
         message = "Not enough money!";
         return;
     }
 
-    money -= bet;
+    global.money -= bet;
 
     winnings = 0;
     spinning = true;
@@ -82,9 +81,9 @@ function check_result() {
         message = "No match! You lose!";
     }
 
-    // Add winnings to money
-    money += winnings;
+    // Add winnings to global money
+    global.money += winnings;
 
     // Adjust bet based on remaining money
-    bet = min(bet, money);
+    bet = min(bet, global.money);
 }

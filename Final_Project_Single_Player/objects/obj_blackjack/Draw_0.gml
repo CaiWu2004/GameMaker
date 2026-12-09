@@ -13,7 +13,7 @@ draw_text_transformed(
 );
 
 // Money and bet
-draw_text(center_x, 90, "Money: $" + string(money));
+draw_text(center_x, 90, "Money: $" + string(global.money));
 draw_text(center_x, 115, "Bet: $" + string(bet));
 
 // Dealer score
@@ -107,8 +107,7 @@ else if (game_state == "result") {
     draw_text(center_x, 620, "ENTER - Next Round");
 }
 else if (game_state == "gameover") {
-
-    draw_text(center_x, 620, "R - Restart Game");
+     draw_text(center_x, 620, "You are out of money!");
 }
 
 draw_set_color(c_white);

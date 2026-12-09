@@ -14,3 +14,8 @@ goto_room = function(_room){
 		room_goto(_room)
 	}
 }
+
+// Initialize player's money (only if scr_day_events didn't already)
+if (!variable_global_exists("money")) {
+    global.money = 10000;
+}

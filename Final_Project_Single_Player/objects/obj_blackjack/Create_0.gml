@@ -1,7 +1,6 @@
 randomize();
 
-money = 1000;
-bet = 100;
+bet = min(100, global.money);
 bet_increment = 25;
 deck = [];
 player_hand = [];
@@ -60,15 +59,15 @@ function hand_value(hand) {
 function end_round(result) {
 
     if (result == "blackjack") {
-        money += bet * 2.5;
+        global.money += bet * 2.5;
         message = "Blackjack! You win!";
     }
     else if (result == "win") {
-        money += bet * 2;
+        global.money += bet * 2;
         message = "You win!";
     }
     else if (result == "tie") {
-        money += bet;
+        global.money += bet;
         message = "Push! It's a tie.";
     }
     else {
@@ -78,16 +77,15 @@ function end_round(result) {
     game_state = "result";
 }
 
-
 // Start a new round
 function start_round() {
 
-    if (bet > money || bet <= 0) {
-        message = "Invalid bet!";
-        return;
-    }
+	if (bet > global.money || bet <= 0) {
+		message = "Invalid bet!";
+		return;
+	}
 
-    money -= bet;
+	global.money -= bet;
 
     shuffle_deck();
 

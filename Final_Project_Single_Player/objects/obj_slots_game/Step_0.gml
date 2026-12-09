@@ -1,3 +1,4 @@
+// Return to Casino
 if (keyboard_check_pressed(vk_escape)) {
     room_goto(Casino);
     exit;
@@ -12,12 +13,12 @@ var center_y = room_height / 2;
 if (!spinning) {
 
     if (keyboard_check_pressed(vk_up)) {
-        bet = min(bet + bet_increment, money);
+        bet = min(bet + bet_increment, global.money);
     }
 
     if (keyboard_check_pressed(vk_down)) {
         bet = max(25, bet - bet_increment);
-        bet = min(bet, money);
+        bet = min(bet, global.money);
     }
 
     if (keyboard_check_pressed(vk_space)) {
@@ -45,7 +46,6 @@ else {
 
     spin_timer += 1;
 
-    // Update the three reels
     for (var i = 0; i < 3; i++) {
 
         if (spin_timer < spin_duration[i]) {
@@ -57,17 +57,10 @@ else {
         }
     }
 
-    // Stop spinning and check the result
     if (spin_timer >= spin_duration[2]) {
 
         spinning = false;
 
         check_result();
     }
-}
-
-
-// Restart the game
-if (keyboard_check_pressed(ord("R"))) {
-    room_restart();
 }

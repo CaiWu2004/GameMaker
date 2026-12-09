@@ -120,7 +120,7 @@ draw_set_color(c_white);
 draw_text_transformed(
     center_x - 220,
     center_y + 155,
-    "Money: $" + string(money),
+    "Money: $" + string(global.money),
     1.5, 1.5, 0
 );
 
@@ -204,22 +204,15 @@ draw_text(
     "SPACE / CLICK - Spin"
 );
 
-draw_text(
-    center_x,
-    center_y + 265,
-    "R - Restart Game"
-);
-
-
-// Out of money
-if (money <= 0 && !spinning) {
+//out of money
+if (global.money <= 0 && !spinning) {
 
     draw_set_color(c_yellow);
 
     draw_text(
         center_x,
         center_y + 285,
-        "Out of money! Press R to restart."
+        "Out of money!"
     );
 }
 
